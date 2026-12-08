@@ -1,0 +1,295 @@
+{
+ "actions": [],
+ "autoname": "format:DAS-{employee}-{attendance_date}",
+ "creation": "2026-11-10 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "employee",
+  "employee_name",
+  "company",
+  "attendance_date",
+  "column_break_header",
+  "working_policy",
+  "first_check_in",
+  "last_check_out",
+  "section_hours",
+  "gross_working_hours",
+  "total_break_hours",
+  "net_working_hours",
+  "column_break_hours",
+  "normal_working_hours",
+  "overtime_hours",
+  "approved_overtime_hours",
+  "section_status",
+  "processing_status",
+  "overtime_approval_status",
+  "column_break_status",
+  "approved_by",
+  "approval_date",
+  "approval_remarks",
+  "exception_remarks",
+  "section_details",
+  "sessions",
+  "breaks",
+  "section_links",
+  "attendance",
+  "last_processed_at"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Employee",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "employee.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Employee Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "attendance_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Attendance Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_header",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "working_policy",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Working Policy",
+   "options": "Working Policy",
+   "read_only": 1
+  },
+  {
+   "fieldname": "first_check_in",
+   "fieldtype": "Datetime",
+   "label": "First Check In",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_check_out",
+   "fieldtype": "Datetime",
+   "label": "Last Check Out",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_hours",
+   "fieldtype": "Section Break",
+   "label": "Working Hours & Overtime"
+  },
+  {
+   "default": "0.0",
+   "fieldname": "gross_working_hours",
+   "fieldtype": "Float",
+   "label": "Gross Working Hours",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "default": "0.0",
+   "fieldname": "total_break_hours",
+   "fieldtype": "Float",
+   "label": "Total Break Hours",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "default": "0.0",
+   "fieldname": "net_working_hours",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Net Working Hours",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_hours",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0.0",
+   "fieldname": "normal_working_hours",
+   "fieldtype": "Float",
+   "label": "Normal Working Hours",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "default": "0.0",
+   "fieldname": "overtime_hours",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Calculated Overtime (Hours)",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "default": "0.0",
+   "fieldname": "approved_overtime_hours",
+   "fieldtype": "Float",
+   "label": "Approved Overtime (Hours)",
+   "precision": "2"
+  },
+  {
+   "fieldname": "section_status",
+   "fieldtype": "Section Break",
+   "label": "Status & Overtime Approval"
+  },
+  {
+   "default": "Processed",
+   "fieldname": "processing_status",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Processing Status",
+   "options": "Processed\nIncomplete\nException\nFlagged for Review"
+  },
+  {
+   "default": "Not Applicable",
+   "fieldname": "overtime_approval_status",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Overtime Approval Status",
+   "options": "Not Applicable\nPending\nApproved\nRejected"
+  },
+  {
+   "fieldname": "column_break_status",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Link",
+   "label": "Approved By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approval_date",
+   "fieldtype": "Datetime",
+   "label": "Approval Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approval_remarks",
+   "fieldtype": "Small Text",
+   "label": "Approval Remarks"
+  },
+  {
+   "fieldname": "exception_remarks",
+   "fieldtype": "Small Text",
+   "label": "Exception Remarks",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_details",
+   "fieldtype": "Section Break",
+   "label": "Detailed Attendance Sessions"
+  },
+  {
+   "fieldname": "sessions",
+   "fieldtype": "Table",
+   "label": "Sessions",
+   "options": "Daily Attendance Session Detail"
+  },
+  {
+   "fieldname": "breaks",
+   "fieldtype": "Table",
+   "label": "Breaks",
+   "options": "Daily Attendance Break Detail"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_links",
+   "fieldtype": "Section Break",
+   "label": "HRMS Attendance Link"
+  },
+  {
+   "fieldname": "attendance",
+   "fieldtype": "Link",
+   "label": "Attendance",
+   "options": "Attendance",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_processed_at",
+   "fieldtype": "Datetime",
+   "label": "Last Processed At",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-11-10 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Mobile App Management",
+ "name": "Daily Attendance Summary",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR User",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Employee"
+  }
+ ],
+ "search_fields": "employee,employee_name,company,attendance_date,processing_status",
+ "sort_field": "attendance_date",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

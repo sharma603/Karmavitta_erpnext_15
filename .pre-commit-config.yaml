@@ -8,7 +8,7 @@ repos:
     rev: v5.0.0
     hooks:
       - id: trailing-whitespace
-        files: "karmavitta.*"
+        files: "erpnext_mobile_app.*"
         exclude: ".*json$|.*txt$|.*csv|.*md|.*svg"
       - id: check-merge-conflict
       - id: check-ast
@@ -38,11 +38,11 @@ repos:
         # Ignore any files that might contain jinja / bundles
         exclude: |
             (?x)^(
-                karmavitta/public/dist/.*|
+                erpnext_mobile_app/public/dist/.*|
                 .*node_modules.*|
                 .*boilerplate.*|
-                karmavitta/templates/includes/.*|
-                karmavitta/public/js/lib/.*
+                erpnext_mobile_app/templates/includes/.*|
+                erpnext_mobile_app/public/js/lib/.*
             )$
 
 
@@ -55,12 +55,12 @@ repos:
         # Ignore any files that might contain jinja / bundles
         exclude: |
             (?x)^(
-                karmavitta/public/dist/.*|
+                erpnext_mobile_app/public/dist/.*|
                 cypress/.*|
                 .*node_modules.*|
                 .*boilerplate.*|
-                karmavitta/templates/includes/.*|
-                karmavitta/public/js/lib/.*
+                erpnext_mobile_app/templates/includes/.*|
+                erpnext_mobile_app/public/js/lib/.*
             )$
 
 ci:

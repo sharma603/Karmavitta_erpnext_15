@@ -1,0 +1,9 @@
+[pre_model_sync]
+erpnext_mobile_app.patches.v1_1.remove_face_features
+erpnext_mobile_app.patches.v1_1.rename_mobile_app_configuration
+erpnext_mobile_app.patches.v1_1.rename_flexible_attendance_session
+
+[post_model_sync]
+erpnext_mobile_app.patches.v1_1.backfill_attendance_session_geofence_locations
+erpnext_mobile_app.patches.v1_1.clear_unset_attendance_location_labels
+erpnext_mobile_app.patches.v1_1.add_mobile_employee_advance_permissions

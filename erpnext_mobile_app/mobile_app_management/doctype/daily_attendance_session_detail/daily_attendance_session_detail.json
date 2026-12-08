@@ -1,0 +1,75 @@
+{
+ "actions": [],
+ "creation": "2026-11-10 12:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "check_in",
+  "check_out",
+  "gross_hours",
+  "break_hours",
+  "net_hours",
+  "attendance_session"
+ ],
+ "fields": [
+  {
+   "fieldname": "check_in",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Check In",
+   "reqd": 1
+  },
+  {
+   "fieldname": "check_out",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Check Out"
+  },
+  {
+   "default": "0.0",
+   "fieldname": "gross_hours",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Gross Hours",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "default": "0.0",
+   "fieldname": "break_hours",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Break Hours",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "default": "0.0",
+   "fieldname": "net_hours",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Net Hours",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "attendance_session",
+   "fieldtype": "Link",
+   "label": "Attendance Session",
+   "options": "Attendance Session"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-11-10 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Mobile App Management",
+ "name": "Daily Attendance Session Detail",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

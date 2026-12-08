@@ -1,0 +1,25 @@
+{
+ "doctype":"DocType","name":"Attendance Correction Request","module":"Mobile Attendance","autoname":"hash","engine":"InnoDB","track_changes":1,
+ "field_order":["employee","attendance_session","status","reason","section_break_original","original_check_in","original_check_out","section_break_requested","requested_check_in","requested_check_out","section_break_review","reviewer","reviewed_at","review_reason"],
+ "fields":[
+  {"fieldname":"employee","fieldtype":"Link","label":"Employee","options":"Employee","reqd":1,"in_list_view":1,"in_standard_filter":1},
+  {"fieldname":"attendance_session","fieldtype":"Link","label":"Attendance Session","options":"Attendance Session","reqd":1,"in_list_view":1},
+  {"fieldname":"status","fieldtype":"Select","label":"Status","options":"Pending\nApproved\nRejected","default":"Pending","in_list_view":1,"in_standard_filter":1},
+  {"fieldname":"reason","fieldtype":"Small Text","label":"Employee Reason","reqd":1},
+  {"fieldname":"section_break_original","fieldtype":"Section Break","label":"Original Times"},
+  {"fieldname":"original_check_in","fieldtype":"Datetime","label":"Original Check In","read_only":1},
+  {"fieldname":"original_check_out","fieldtype":"Datetime","label":"Original Check Out","read_only":1},
+  {"fieldname":"section_break_requested","fieldtype":"Section Break","label":"Requested Times"},
+  {"fieldname":"requested_check_in","fieldtype":"Datetime","label":"Requested Check In","reqd":1},
+  {"fieldname":"requested_check_out","fieldtype":"Datetime","label":"Requested Check Out"},
+  {"fieldname":"section_break_review","fieldtype":"Section Break","label":"Review"},
+  {"fieldname":"reviewer","fieldtype":"Link","label":"Reviewed By","options":"User","read_only":1},
+  {"fieldname":"reviewed_at","fieldtype":"Datetime","label":"Reviewed At","read_only":1},
+  {"fieldname":"review_reason","fieldtype":"Small Text","label":"Review Reason"}
+ ],
+ "permissions":[
+  {"role":"System Manager","read":1,"write":1,"create":1,"delete":1,"report":1,"export":1},
+  {"role":"HR Manager","read":1,"write":1,"create":1,"delete":1,"report":1,"export":1},
+  {"role":"HR User","read":1,"write":1,"report":1}
+ ]
+}

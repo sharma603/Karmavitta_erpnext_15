@@ -1,0 +1,19 @@
+{
+ "app": "erpnext_mobile_app",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon": "smartphone",
+ "icon_type": "Link",
+ "idx": 0,
+ "label": "Mobile App Management",
+ "link_to": "Mobile App Management",
+ "link_type": "Workspace Sidebar",
+ "logo_url": "/assets/erpnext_mobile_app/icons/desktop_icons/mobile_app_management.svg",
+ "name": "Mobile App Management",
+ "owner": "Administrator",
+ "parent_icon": "",
+ "restrict_removal": 0,
+ "roles": [],
+ "standard": 1
+}

@@ -1,0 +1,159 @@
+{
+ "actions": [],
+ "creation": "2026-09-10 13:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "default_company",
+  "column_break_general",
+  "mobile_api_key",
+  "section_break_mobile",
+  "max_checkins_per_day",
+  "column_break_rules",
+  "require_gps",
+  "geofence_radius_meters",
+  "strict_geofence",
+  "auto_log_type",
+  "min_minutes_between_checkin_checkout",
+  "section_break_locations",
+  "allowed_locations",
+  "section_break_integration",
+  "sync_to_employee_checkin",
+  "sync_to_hr_attendance"
+ ],
+ "fields": [
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enable Mobile Attendance"
+  },
+  {
+   "fieldname": "default_company",
+   "fieldtype": "Link",
+   "label": "Default Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "column_break_general",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Generated automatically during install. Use Show Key, Copy Key, or Download Key below to configure the mobile app.",
+   "fieldname": "mobile_api_key",
+   "fieldtype": "Data",
+   "label": "Mobile API Key",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_mobile",
+   "fieldtype": "Section Break",
+   "label": "Mobile App Rules"
+  },
+  {
+   "default": "20",
+   "fieldname": "max_checkins_per_day",
+   "fieldtype": "Int",
+   "label": "Max Check-ins Per Day"
+  },
+  {
+   "fieldname": "column_break_rules",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "require_gps",
+   "fieldtype": "Check",
+   "label": "Require GPS Location"
+  },
+  {
+   "default": "500",
+   "fieldname": "geofence_radius_meters",
+   "fieldtype": "Int",
+   "label": "Default Geofence Radius (meters)"
+  },
+  {
+   "default": "0",
+   "description": "When off (recommended): if the employee selects a known site (e.g. doha), GPS is recorded but a wrong map pin will not block check-in. When on: phone must be inside the geofence radius.",
+   "fieldname": "strict_geofence",
+   "fieldtype": "Check",
+   "label": "Strict Geofence"
+  },
+  {
+   "default": "Auto",
+   "description": "Auto = first log IN, second OUT, and so on",
+   "fieldname": "auto_log_type",
+   "fieldtype": "Select",
+   "label": "Log Type Mode",
+   "options": "Auto\nIN\nOUT\nAsk User"
+  },
+  {
+   "default": "10",
+   "description": "Minimum minutes after Check-in before Check-out is allowed. Set 0 to allow immediate check-out. Used by ERPNext API and the mobile app.",
+   "fieldname": "min_minutes_between_checkin_checkout",
+   "fieldtype": "Int",
+   "label": "Min Minutes Before Check-out",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "section_break_locations",
+   "fieldtype": "Section Break",
+   "label": "Allowed Locations (Geofence)"
+  },
+  {
+   "fieldname": "allowed_locations",
+   "fieldtype": "Table",
+   "label": "Allowed Locations",
+   "options": "Mobile Attendance Location"
+  },
+  {
+   "fieldname": "section_break_integration",
+   "fieldtype": "Section Break",
+   "label": "Integration"
+  },
+  {
+   "default": "1",
+   "description": "Creates ERPNext Employee Checkin when HRMS app is installed",
+   "fieldname": "sync_to_employee_checkin",
+   "fieldtype": "Check",
+   "label": "Sync to Employee Checkin"
+  },
+  {
+   "default": "1",
+   "description": "Create/update HR Attendance (Present) for the day from attendance IN/OUT. Also enables Employee Checkin sync.",
+   "fieldname": "sync_to_hr_attendance",
+   "fieldtype": "Check",
+   "label": "Sync to HR Attendance"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-09-10 13:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Mobile Attendance",
+ "name": "Mobile App Configuration",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "HR Manager",
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

@@ -1,0 +1,16 @@
+{
+ "doctype": "Page",
+ "name": "flexible-attendance",
+ "page_name": "flexible-attendance",
+ "title": "Attendance Overview",
+ "module": "Mobile Attendance",
+ "standard": "Yes",
+ "icon": "octicon octicon-clock",
+ "roles": [
+  {"role": "System Manager"},
+  {"role": "HR Manager"},
+  {"role": "HR User"},
+  {"role": "Employee Manager"},
+  {"role": "Employee"}
+ ]
+}

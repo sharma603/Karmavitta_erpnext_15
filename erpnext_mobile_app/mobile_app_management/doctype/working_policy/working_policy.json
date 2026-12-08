@@ -1,0 +1,175 @@
+{
+ "actions": [],
+ "autoname": "field:policy_name",
+ "creation": "2026-11-10 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "policy_name",
+  "company",
+  "is_active",
+  "column_break_1",
+  "normal_working_hours",
+  "overtime_after",
+  "enable_overtime",
+  "deduct_unpaid_breaks",
+  "section_validity",
+  "effective_from",
+  "effective_to",
+  "column_break_validity",
+  "description",
+  "section_employees",
+  "applicable_employees"
+ ],
+ "fields": [
+  {
+   "fieldname": "policy_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Policy Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Is Active"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "8.0",
+   "fieldname": "normal_working_hours",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Normal Working Hours",
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "default": "8.0",
+   "fieldname": "overtime_after",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Overtime After (Hours)",
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_overtime",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Enable Overtime"
+  },
+  {
+   "default": "1",
+   "fieldname": "deduct_unpaid_breaks",
+   "fieldtype": "Check",
+   "label": "Deduct Unpaid Breaks from Net Working Hours"
+  },
+  {
+   "fieldname": "section_validity",
+   "fieldtype": "Section Break",
+   "label": "Policy Validity"
+  },
+  {
+   "default": "Today",
+   "fieldname": "effective_from",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Effective From",
+   "reqd": 1
+  },
+  {
+   "fieldname": "effective_to",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Effective To"
+  },
+  {
+   "fieldname": "column_break_validity",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "description": "Optional: If specified, this policy applies only to the selected employees. If left empty, this policy applies to all employees in the company.",
+   "fieldname": "section_employees",
+   "fieldtype": "Section Break",
+   "label": "Employee Overrides (Optional)"
+  },
+  {
+   "fieldname": "applicable_employees",
+   "fieldtype": "Table",
+   "label": "Applicable Employees",
+   "options": "Working Policy Employee Override"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-11-10 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Mobile App Management",
+ "name": "Working Policy",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "policy_name,company",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

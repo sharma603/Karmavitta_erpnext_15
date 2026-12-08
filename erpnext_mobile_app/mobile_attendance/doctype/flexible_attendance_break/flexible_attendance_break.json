@@ -1,0 +1,10 @@
+{
+ "doctype":"DocType","name":"Flexible Attendance Break","module":"Mobile Attendance","istable":1,"engine":"InnoDB",
+ "field_order":["started_at","ended_at","is_paid","duration_seconds"],
+ "fields":[
+  {"fieldname":"started_at","fieldtype":"Datetime","label":"Started At","reqd":1},
+  {"fieldname":"ended_at","fieldtype":"Datetime","label":"Ended At"},
+  {"fieldname":"is_paid","fieldtype":"Check","label":"Paid Break","default":"0"},
+  {"fieldname":"duration_seconds","fieldtype":"Int","label":"Duration (seconds)","read_only":1}
+ ],"permissions":[]
+}

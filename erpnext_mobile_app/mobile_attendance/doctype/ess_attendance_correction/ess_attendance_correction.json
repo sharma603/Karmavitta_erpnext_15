@@ -1,0 +1,105 @@
+{
+  "doctype": "DocType",
+  "name": "ESS Attendance Correction",
+  "module": "Mobile Attendance",
+  "autoname": "ESS-COR-.#####",
+  "track_changes": 1,
+  "field_order": [
+    "employee",
+    "approver",
+    "check_in",
+    "check_out",
+    "reason",
+    "status",
+    "review_comment",
+    "reviewed_by",
+    "reviewed_at"
+  ],
+  "fields": [
+    {
+      "fieldname": "employee",
+      "label": "Employee",
+      "fieldtype": "Link",
+      "options": "Employee",
+      "read_only": 1
+    },
+    {
+      "fieldname": "approver",
+      "label": "Approver",
+      "fieldtype": "Link",
+      "options": "User",
+      "read_only": 1
+    },
+    {
+      "fieldname": "check_in",
+      "label": "Requested Check In",
+      "fieldtype": "Datetime",
+      "options": null,
+      "read_only": 1
+    },
+    {
+      "fieldname": "check_out",
+      "label": "Requested Check Out",
+      "fieldtype": "Datetime",
+      "options": null,
+      "read_only": 1
+    },
+    {
+      "fieldname": "reason",
+      "label": "Reason",
+      "fieldtype": "Small Text",
+      "options": null,
+      "read_only": 1
+    },
+    {
+      "fieldname": "status",
+      "label": "Decision",
+      "fieldtype": "Select",
+      "options": "Pending\nApproved\nRejected",
+      "read_only": 0
+    },
+    {
+      "fieldname": "review_comment",
+      "label": "Review Comment",
+      "fieldtype": "Small Text",
+      "options": null,
+      "read_only": 0
+    },
+    {
+      "fieldname": "reviewed_by",
+      "label": "Reviewed By",
+      "fieldtype": "Link",
+      "options": "User",
+      "read_only": 1
+    },
+    {
+      "fieldname": "reviewed_at",
+      "label": "Reviewed At",
+      "fieldtype": "Datetime",
+      "options": null,
+      "read_only": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "HR Manager",
+      "read": 1,
+      "write": 1
+    },
+    {
+      "role": "HR User",
+      "read": 1,
+      "write": 1
+    },
+    {
+      "role": "Employee Manager",
+      "read": 1,
+      "write": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1
+    }
+  ]
+}

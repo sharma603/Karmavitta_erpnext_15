@@ -1,0 +1,35 @@
+{
+ "doctype":"DocType","name":"Attendance Session","module":"Mobile Attendance","autoname":"hash","engine":"InnoDB","track_changes":1,
+ "field_order":["employee","employee_name","company","department","branch","status","column_break_1","check_in","check_out","check_in_location","check_in_latitude","check_in_longitude","check_out_location","check_out_latitude","check_out_longitude","section_break_breaks","breaks","section_break_totals","unpaid_break_seconds","net_working_seconds","flagged_for_review","review_note","check_in_request_id","last_action_request_id"],
+ "fields":[
+  {"fieldname":"employee","fieldtype":"Link","label":"Employee","options":"Employee","reqd":1,"in_list_view":1,"in_standard_filter":1},
+  {"fieldname":"employee_name","fieldtype":"Data","label":"Employee Name","fetch_from":"employee.employee_name","read_only":1,"in_list_view":1},
+  {"fieldname":"company","fieldtype":"Link","label":"Company","options":"Company","fetch_from":"employee.company","read_only":1,"in_standard_filter":1},
+  {"fieldname":"department","fieldtype":"Link","label":"Department","options":"Department","fetch_from":"employee.department","read_only":1,"in_standard_filter":1},
+  {"fieldname":"branch","fieldtype":"Link","label":"Branch","options":"Branch","fetch_from":"employee.branch","read_only":1,"in_standard_filter":1},
+  {"fieldname":"status","fieldtype":"Select","label":"Status","options":"Working\nOn Break\nCompleted\nIncomplete","default":"Working","in_list_view":1,"in_standard_filter":1},
+  {"fieldname":"column_break_1","fieldtype":"Column Break"},
+  {"fieldname":"check_in","fieldtype":"Datetime","label":"Check In","reqd":1,"in_list_view":1},
+  {"fieldname":"check_out","fieldtype":"Datetime","label":"Check Out","in_list_view":1},
+  {"fieldname":"check_in_location","fieldtype":"Data","label":"Check In Location","read_only":1,"in_list_view":1},
+  {"fieldname":"check_in_latitude","fieldtype":"Float","label":"Check In Latitude","precision":"8"},
+  {"fieldname":"check_in_longitude","fieldtype":"Float","label":"Check In Longitude","precision":"8"},
+  {"fieldname":"check_out_location","fieldtype":"Data","label":"Check Out Location","read_only":1,"in_list_view":1,"depends_on":"eval:doc.check_out"},
+  {"fieldname":"check_out_latitude","fieldtype":"Float","label":"Check Out Latitude","precision":"8","depends_on":"eval:doc.check_out"},
+  {"fieldname":"check_out_longitude","fieldtype":"Float","label":"Check Out Longitude","precision":"8","depends_on":"eval:doc.check_out"},
+  {"fieldname":"section_break_breaks","fieldtype":"Section Break","label":"Breaks"},
+  {"fieldname":"breaks","fieldtype":"Table","label":"Breaks","options":"Flexible Attendance Break"},
+  {"fieldname":"section_break_totals","fieldtype":"Section Break","label":"Working Time"},
+  {"fieldname":"unpaid_break_seconds","fieldtype":"Int","label":"Unpaid Break Seconds","read_only":1,"default":"0"},
+  {"fieldname":"net_working_seconds","fieldtype":"Int","label":"Net Working Seconds","read_only":1,"default":"0"},
+  {"fieldname":"flagged_for_review","fieldtype":"Check","label":"Flagged For Review","default":"0","in_list_view":1},
+  {"fieldname":"review_note","fieldtype":"Small Text","label":"Review Note"},
+  {"fieldname":"check_in_request_id","fieldtype":"Data","label":"Check In Request ID","unique":1,"hidden":1},
+  {"fieldname":"last_action_request_id","fieldtype":"Data","label":"Last Action Request ID","hidden":1}
+ ],
+ "permissions":[
+  {"role":"System Manager","read":1,"write":1,"create":1,"delete":1,"report":1,"export":1},
+  {"role":"HR Manager","read":1,"report":1,"export":1},
+  {"role":"HR User","read":1,"report":1,"export":1}
+ ]
+}
